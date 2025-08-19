@@ -1,0 +1,106 @@
+*
+{
+    padding: 0px;
+    margin: 0px;
+}
+.row1
+{
+    width: 100%;
+    font-size: 12px;
+    padding-left: 105px;
+    padding-top: 12px;
+    background-color: rgb(250, 250, 252);
+    color: rgb(62, 62, 63);
+    font-weight:470;
+    height: 40vh;
+   
+    
+    
+}
+ul
+{
+    display: flex;
+    list-style-type: none;
+    
+}
+li
+{
+    padding-right: 40px;
+}
+.row2
+{
+    
+    background-color:rgb(250, 250, 252);
+    display: flex;
+    font-size: 12px;
+    text-align: center;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-right: 80px;
+}
+.row3
+{
+    width: 100%;
+    font-size: 12px;
+    text-align: center;
+    font-weight:500;
+    background-color: rgb(245, 245, 247);
+
+}
+.row4
+{
+    width: 100%;
+    display: flex;
+    
+}
+.row6
+{
+    width: 100%;
+    
+    padding-left: 50px;
+}
+.to
+{
+    font-size: 55px;
+    color: black;
+
+}
+
+.hoo, .cardi
+{
+    transition: 1s;
+}
+.hoo:hover
+{
+    transition: 1s;
+    transform: scale(1.1);
+    cursor: pointer;
+    
+}
+.cardi:hover
+{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.row7
+{
+    background-color: rgb(245, 245, 247);
+    width: 100%;
+    display: flex;
+    padding-left: 50px;
+   
+}
+.carda
+{
+    transition: 1s;
+    background-color: white;
+    border-radius: 20px;
+}
+.carda:hover
+{
+    transform: scale(1.1);
+    cursor: pointer;
+    
+}
+
+
